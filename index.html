@@ -4,20 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
     
-    <!-- PWA & Meta Tags -->
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="application-name" content="NavigateU Pro">
-    <meta name="apple-mobile-web-app-title" content="NavigateU Pro">
+    <meta name="application-name" content="LifeX">
+    <meta name="apple-mobile-web-app-title" content="LifeX">
     <meta name="theme-color" content="#021C1E">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     
-    <title>NavigateU Pro | Premium</title>
+    <title>LifeX | Premium</title>
     
-    <!-- Fonts & Icons -->
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;800&display=swap" rel="stylesheet">
     <script src="https://unpkg.com/lucide@latest"></script>
-    <!-- GSAP for buttery animations -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
     
     <style>
@@ -333,14 +330,12 @@
 
 <div class="bg-container"><div class="orb orb-1"></div><div class="orb orb-2"></div><div class="orb orb-3"></div></div>
 
-<!-- TOAST -->
 <div id="toast"><i id="toast-icon" data-lucide="check-circle" size="20" style="color:var(--ccu-teal);"></i><span id="toast-msg">Success</span></div>
 
-<!-- LOGIN -->
 <div id="login-view">
     <div class="login-card">
         <div class="logo-mark"><i data-lucide="compass" size="44"></i></div>
-        <h1 style="color:white; margin:0; font-size:32px; font-weight:800; letter-spacing:-1px;">NavigateU <span style="color:var(--neon-teal);">Pro</span></h1>
+        <h1 style="color:white; margin:0; font-size:32px; font-weight:800; letter-spacing:-1px;">LifeX <span style="color:var(--neon-teal);">Premium</span></h1>
         <p style="color:rgba(255,255,255,0.5); font-size:15px; margin-top:8px; text-transform:uppercase; letter-spacing:2px; font-weight:600;">Coastal Premium</p>
         <div style="margin: 40px 0 20px;">
             <input type="text" id="username" class="input-field" placeholder="Enter your name">
@@ -350,7 +345,6 @@
     </div>
 </div>
 
-<!-- MAIN APP -->
 <div id="app">
     <div id="dashboard-view">
         <header>
@@ -373,12 +367,8 @@
     </div>
 </div>
 
-<!-- ================= VIEWS ================= -->
-
-<!-- MOOD -->
 <div id="view-mood" class="view"><div class="view-head"><div class="back-btn" onclick="App.close()"><i data-lucide="chevron-down"></i></div><span class="view-title">Energy Level</span></div><div class="view-content"><h2 class="anim-element" style="text-align:center; color:rgba(255,255,255,0.6); font-weight:500; margin-bottom:40px;">How are you feeling right now?</h2><div class="mood-grid"><div class="mood-btn anim-element" onclick="Mood.log('Stellar', 'Keep that energy up! ✨')"><span>🤩</span><span>Stellar</span></div><div class="mood-btn anim-element" onclick="Mood.log('Balanced', 'Smooth sailing. 🌊')"><span>😌</span><span>Balanced</span></div><div class="mood-btn anim-element" onclick="Mood.log('Drained', 'Time to recharge. 🔋')"><span>🫠</span><span>Drained</span></div><div class="mood-btn anim-element" onclick="Mood.log('Anxious', 'Breathe. You got this. 💨')"><span>🌪️</span><span>Anxious</span></div></div></div></div>
 
-<!-- ADVISING -->
 <div id="view-advising" class="view">
     <div class="view-head"><div class="back-btn" onclick="App.close()"><i data-lucide="chevron-down"></i></div><span class="view-title">Advisor Sync</span></div>
     <div class="view-content">
@@ -401,7 +391,6 @@
     </div>
 </div>
 
-<!-- TASKS -->
 <div id="view-tasks" class="view">
     <div class="view-head"><div class="back-btn" onclick="App.close()"><i data-lucide="chevron-down"></i></div><span class="view-title">Action Items</span></div>
     <div class="view-content">
@@ -413,7 +402,6 @@
     </div>
 </div>
 
-<!-- HYDRO -->
 <div id="view-hydro" class="view">
     <div class="view-head"><div class="back-btn" onclick="App.close()"><i data-lucide="chevron-down"></i></div><span class="view-title">Hydration</span></div>
     <div class="view-content" style="display:flex; flex-direction:column; align-items:center;">
@@ -427,22 +415,16 @@
     </div>
 </div>
 
-<!-- YOGA -->
 <div id="view-yoga" class="view"><div class="view-head"><div class="back-btn" onclick="App.close()"><i data-lucide="chevron-down"></i></div><span class="view-title">Studio Flow</span></div><div class="view-content"><canvas id="yoga-canvas" width="600" height="350" class="anim-element"></canvas><div class="anim-element" style="display:flex; gap:12px; overflow-x:auto; padding-bottom:20px;"><button class="btn btn-outline" style="flex:1; white-space:nowrap; border-radius:16px;" onclick="Yoga.set(0)">Lotus</button><button class="btn btn-outline" style="flex:1; white-space:nowrap; border-radius:16px;" onclick="Yoga.set(1)">Down Dog</button><button class="btn btn-outline" style="flex:1; white-space:nowrap; border-radius:16px;" onclick="Yoga.set(2)">Warrior</button></div></div></div>
 
-<!-- BREATHE -->
 <div id="view-breathe" class="view"><div class="view-head"><div class="back-btn" onclick="App.close()"><i data-lucide="chevron-down"></i></div><span class="view-title">Breathwork</span></div><div class="view-content" style="text-align:center; display:flex; flex-direction:column; align-items:center; justify-content:center; height:70%;"><div class="breathe-circle anim-element" id="b-circle"><div class="breathe-inner" id="b-text">Start</div></div><p class="anim-element" style="margin-top:40px; color:rgba(255,255,255,0.6); font-size:18px;">4-7-8 Deep Relaxation</p><button class="btn anim-element" onclick="Breathe.start()" style="margin-top:30px; width:auto; padding:20px 50px; background:var(--neon-teal); color:var(--bg-dark);">Begin Cycle</button></div></div>
 
-<!-- GROUNDING -->
 <div id="view-ground" class="view"><div class="view-head"><div class="back-btn" onclick="App.close()"><i data-lucide="chevron-down"></i></div><span class="view-title">5-4-3-2-1</span></div><div class="view-content"><div class="anim-element list-item" style="border-left:4px solid #ef4444;"><div><strong style="font-size:20px; color:white;">5</strong> <span style="color:rgba(255,255,255,0.7);">Things you see</span></div><i data-lucide="eye" style="color:#ef4444;"></i></div><div class="anim-element list-item" style="border-left:4px solid #f97316;"><div><strong style="font-size:20px; color:white;">4</strong> <span style="color:rgba(255,255,255,0.7);">Things you touch</span></div><i data-lucide="hand" style="color:#f97316;"></i></div><div class="anim-element list-item" style="border-left:4px solid #eab308;"><div><strong style="font-size:20px; color:white;">3</strong> <span style="color:rgba(255,255,255,0.7);">Sounds you hear</span></div><i data-lucide="ear" style="color:#eab308;"></i></div><div class="anim-element list-item" style="border-left:4px solid #22c55e;"><div><strong style="font-size:20px; color:white;">2</strong> <span style="color:rgba(255,255,255,0.7);">Things you smell</span></div><i data-lucide="flower" style="color:#22c55e;"></i></div><div class="anim-element list-item" style="border-left:4px solid #3b82f6;"><div><strong style="font-size:20px; color:white;">1</strong> <span style="color:rgba(255,255,255,0.7);">Thing you taste</span></div><i data-lucide="coffee" style="color:#3b82f6;"></i></div></div></div>
 
-<!-- JOURNAL -->
 <div id="view-journal" class="view"><div class="view-head"><div class="back-btn" onclick="App.close()"><i data-lucide="chevron-down"></i></div><span class="view-title">Private Journal</span></div><div class="view-content"><textarea id="j-txt" class="input-field anim-element" style="height:250px; text-align:left; resize:none; font-weight:400; font-size:16px; line-height:1.5;" placeholder="Unload your thoughts here..."></textarea><button class="btn anim-element" style="margin-top:20px;" onclick="Journal.save()">Encrypt & Save</button></div></div>
 
-<!-- OHM -->
 <div id="view-ohm" class="view"><div class="view-head"><div class="back-btn" onclick="App.close()"><i data-lucide="chevron-down"></i></div><span class="view-title">Zen Frequency</span></div><div class="view-content" style="text-align:center; padding-top:80px; position:relative;"><div id="ohm-container" class="anim-element" style="position:relative; width:300px; height:300px; margin:0 auto; display:flex; align-items:center; justify-content:center;"><div id="ohm-btn" onmousedown="Ohm.start()" onmouseup="Ohm.stop()" onmouseleave="Ohm.stop()" ontouchstart="Ohm.start(event)" ontouchend="Ohm.stop(event)">🕉️</div></div><p class="anim-element" style="margin-top:50px; color:rgba(255,255,255,0.6); font-size:18px;">Press and hold to focus</p></div></div>
 
-<!-- RESOURCES -->
 <div id="view-resources" class="view"><div class="view-head"><div class="back-btn" onclick="App.close()"><i data-lucide="chevron-down"></i></div><span class="view-title">Campus Hub</span></div><div class="view-content"><h3 class="anim-element" style="color:var(--neon-teal); margin-bottom:20px;">Quick Links</h3><div class="anim-element list-item" onclick="window.open('https://moodle.coastal.edu/','_blank')"><span style="color:white; font-weight:600;">Moodle Access</span><i data-lucide="external-link" style="color:rgba(255,255,255,0.5);"></i></div><div class="anim-element list-item" onclick="window.open('https://www.coastal.edu/map/','_blank')"><span style="color:white; font-weight:600;">Interactive Map</span><i data-lucide="map" style="color:rgba(255,255,255,0.5);"></i></div><h3 class="anim-element" style="color:#ef4444; margin-top:40px; margin-bottom:20px;">Emergency</h3><div class="anim-element list-item" style="border-color:rgba(239,68,68,0.3); background:rgba(239,68,68,0.05);" onclick="window.location.href='tel:8433492177'"><span style="color:#ef4444; font-weight:700;">Public Safety</span><i data-lucide="phone-call" style="color:#ef4444;"></i></div></div></div>
 
 <script>
@@ -576,7 +558,7 @@ const Advising = {
         const todo = tasks.filter(t => !t.d).map(t => `[ ] ${t.t}`).join('\n');
         const taskStr = `COMPLETED:\n${done || 'None'}\n\nTO DO:\n${todo || 'None'}`;
 
-        return `MapsU PRO REPORT: ${App.user}\n\n-- MESSAGE --\n${message}\n\n-- TASKS STATUS --\n${taskStr}\n\n-- RECENT MOODS --\n${moodStr}`;
+        return `LifeX REPORT: ${App.user}\n\n-- MESSAGE --\n${message}\n\n-- TASKS STATUS --\n${taskStr}\n\n-- RECENT MOODS --\n${moodStr}`;
     },
     
     handleEmailAction: (btnElement) => {
